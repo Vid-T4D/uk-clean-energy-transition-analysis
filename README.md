@@ -16,10 +16,10 @@ Understanding the pace of power-sector decarbonisation—and where fossil-fuel r
 - **Peer Benchmark:** On renewable electricity share, the UK outperformed **France, the United States, and India** while trailing leaders such as Denmark *(note: France maintains lower overall grid carbon intensity due to nuclear baseload, showing why renewable share and carbon intensity should be evaluated together)*.
 
 ## Visualizations
-![UK Electricity Mix](chart1_uk_electricity_mix.png)
-![UK Carbon Intensity](chart2_uk_carbon_intensity.png)
-![Peer Benchmark](chart3_peer_benchmark.png)
+![UK Electricity Mix](chart_1_uk_electricity_mix.png)
+![UK Carbon Intensity](chart_2_uk_carbon_intensity.png)
+![Peer Benchmark](chart_3_peer_benchmark.png)
 
 ## Files
 - `uk_clean_energy_transition.ipynb` — Full reproducible analysis notebook
-- `chart1_uk_electricity_mix.png`, `chart2_uk_carbon_intensity.png`, `chart3_peer_benchmark.png` — Exported visuals
+- `chart_1_uk_electricity_mix.png`, `chart_2_uk_carbon_intensity.png`, `chart_3_peer_benchmark.png` — Exported visuals
